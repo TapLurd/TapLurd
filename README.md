@@ -1,6 +1,6 @@
 ![Header Banner](https://github.com/TapLurd/TapLurd/blob/2628e74dba01b8964715e22d73923b7b9fa350b7/______________________________________.jpg)
 
-## Hey There! 👋
+## Hey There!
 
 I'm a Computer Science student - 🇵🇭 Based in the Philippines, with a passion for AI, web development, and game development.
 
